@@ -99,7 +99,7 @@ docker compose -p marketplace-prod -f compose-prod.yaml down -v
 
 ## Переменные окружения
 
-Базовые локальные настройки вынесены в [.env.example](/Users/i/Desktop/-marketplace-go/.env.example). В нём описаны:
+Базовые локальные настройки вынесены в [.env.example](.env.example). В нём описаны:
 
 - порты и подключение `catalog` к `PostgreSQL`
 - `basket` database URL, `Redis`, `RabbitMQ` и `gRPC`-адрес promotion-сервиса
